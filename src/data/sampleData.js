@@ -23,7 +23,7 @@ export const portfolioData = {
     bio: "Xin chào mọi người, mình là Lương Hoàng Gia Thuận, đến từ TP. Hồ Chí Minh, Việt Nam. Hiện tại, mình là một lập trình viên web app đang theo đuổi đam mê phát triển các hệ thống ứng dụng hiện đại và hữu ích.",
 
     // Đường dẫn ảnh đại diện (có thể dùng link ảnh online hoặc đường dẫn file nội bộ)
-    avatarUrl: "public/21078061_LuongHoangGiaThuan.png",
+    avatarUrl: "public/21078061_LuongHoangGiaThuan.jpg",
 
     // Trạng thái làm việc hiển thị trên ảnh đại diện
     workStatus: {
